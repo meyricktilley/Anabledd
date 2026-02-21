@@ -1,0 +1,51 @@
+<table cellpadding="0" cellspacing="0" border="0" style="font-family: Helvetica, Arial, sans-serif; font-size:14px; line-height:1.4;">
+  <tr>
+    
+    <!-- Logo -->
+    <td style="vertical-align:middle; padding-right:18px;">
+      <img src="https://github.com/meyricktilley/Anabledd/blob/96ac416bbbeac6e5d66e12c8748226952bf15a90/Untitled.png?raw=true"
+           alt="Plaid Anabledd Logo"
+           style="width:110px; height:auto; display:block; border:0;">
+    </td>
+
+    <!-- Divider -->
+    <td style="border-left:2px solid #999999; height:140px;"></td>
+
+    <!-- Text Section -->
+    <td style="vertical-align:middle; padding-left:18px;">
+
+      <!-- Name -->
+      <div style="font-size:18px;">
+        Plaid <span style="font-weight:bold;">Anabledd</span>
+      </div>
+
+      <!-- Tagline -->
+      <div style="font-size:12px; margin-top:4px;">
+        An Accessible Wales for all | Cymru Hygyrch i bawb
+      </div>
+
+      <!-- Address -->
+      <div style="margin-top:12px;">
+        Tŷ Gwynfor, Caerdydd, CF10 4AL
+      </div>
+
+      <!-- Email -->
+      <div style="margin-top:6px;">
+        <a href="mailto:Anabledd@plaid.cymru" 
+           style="text-decoration:underline; color:inherit; font-family: Helvetica, Arial, sans-serif;">
+          Anabledd@plaid.cymru
+        </a>
+      </div>
+
+      <!-- Social -->
+      <div style="margin-top:6px;">
+        <a href="https://lnk.bio/PlaidAnabledd" 
+           target="_blank"
+           style="text-decoration:none; color:inherit;">
+          Social Media links
+        </a>
+      </div>
+
+    </td>
+  </tr>
+</table>
